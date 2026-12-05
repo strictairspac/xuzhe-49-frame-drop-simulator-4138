@@ -1,7 +1,8 @@
 import config from '../../brief.json'
 
 export const meta = config
-export const routes = ['/', '/records', '/workbench', '/handoff'] as const
+export const routes = ['/', '/records', '/workbench', '/handoff', '/rollback'] as const
+export const modules = [...config.modules, '滚动动效撤回']
 export const roles = [
   { value: 'operator', label: '录入员' },
   { value: 'reviewer', label: '复核员' },

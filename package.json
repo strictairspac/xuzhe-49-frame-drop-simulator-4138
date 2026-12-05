@@ -22,6 +22,7 @@
     "dev": "vite",
     "check": "vue-tsc --noEmit",
     "build": "npm run check && vite build",
+    "test": "node --test scripts/rollback.test.mjs",
     "preview": "vite preview"
   },
   "engines": {

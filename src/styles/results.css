@@ -36,3 +36,11 @@
 .plot-diagram polyline { stroke: var(--accent); stroke-width: 2.5px; fill: none; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
 .plot-diagram polyline[data-tone=neutral] { stroke: var(--muted); stroke-dasharray: 6 5; }
 .plot-diagram polyline[data-tone=warn] { stroke: var(--warn); }
+
+.rollback-rule p { margin-bottom: 0; }
+.rollback-rule .metrics { margin-top: 14px; }
+.rollback-table table { white-space: normal; }
+.rollback-table td, .rollback-table th { vertical-align: middle; }
+.rollback-table .small-button { min-height: 31px; padding-inline: 9px !important; font-size: 12px !important; }
+.rollback-actions { display: grid; gap: 19px; grid-template-columns: repeat(3,minmax(0,1fr)); margin-top: 19px; align-items: start; }
+@media (max-width: 980px) { .rollback-actions { grid-template-columns: minmax(0,1fr); } }
